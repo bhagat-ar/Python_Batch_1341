@@ -1,7 +1,7 @@
 import mysql.connector
 import os
 from dotenv import load_dotenv
-
+from mysql.connector import Error
 load_dotenv(override=True)
 
 # Connect to MySQL
@@ -12,9 +12,6 @@ conn = mysql.connector.connect(
     database=os.getenv("MYSQL_DATABASE"),
     port=int(os.getenv("MYSQL_PORT", "3306"))
 )
-
-cursor = conn.cursor()
-
 print("Database connected successfully!")
 
 # Function to Execute INSERT, UPDATE and DELETE
