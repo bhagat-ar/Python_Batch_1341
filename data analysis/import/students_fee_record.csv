@@ -1,0 +1,21 @@
+﻿roll,studentname,course,fees,paidfees,remainingfees
+1,Aarav Sharma,Data Science,50000,25000,25000
+2,Priya Patil,Data Analytics,40000,30000,10000
+3,Rohan Kulkarni,Web Development,30000,15000,15000
+4,Sneha Joshi,Data Science,50000,50000,0
+5,Aditya Deshmukh,Data Analytics,40000,20000,20000
+6,Ananya Shah,Web Development,30000,30000,0
+7,Omkar Jadhav,Data Science,50000,35000,15000
+8,Isha More,Data Analytics,40000,40000,0
+9,Siddharth Pawar,Web Development,30000,10000,20000
+10,Neha Chavan,Data Science,50000,20000,30000
+11,Kunal Bhosale,Data Analytics,40000,25000,15000
+12,Pooja Gaikwad,Web Development,30000,20000,10000
+13,Atharva Shinde,Data Science,50000,45000,5000
+14,Meera Kulkarni,Data Analytics,40000,15000,25000
+15,Vedant Mane,Web Development,30000,5000,25000
+16,Rutuja Pawar,Data Science,50000,30000,20000
+17,Sahil Kapse,Data Analytics,40000,35000,5000
+18,Tanvi Wagh,Web Development,30000,25000,5000
+19,Yash Thakur,Data Science,50000,10000,40000
+20,Kavya Nair,Data Analytics,40000,10000,30000
